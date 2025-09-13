@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "341891935114",
+    "project_id": "rentalcardrivemonitor-ff2d1",
+    "storage_bucket": "rentalcardrivemonitor-ff2d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341891935114:android:1523cbbe618a75d4433673",
+        "android_client_info": {
+          "package_name": "com.car_rental.drivemonitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8DH76iHjcGnRCEYkdWgYhRZuLEzy2Slg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
